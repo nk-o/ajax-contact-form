@@ -1,4 +1,6 @@
 # AJAX Contact Form
+
+> **Unmaintained.** This script is no longer updated. It uses `FILTER_SANITIZE_STRING`, which is deprecated since PHP 8.1, and sends mail with the visitor's address in `From`, which most mail servers now reject. For new projects, use a maintained form library.
 PHP class for send emails using php `mail()` function.
 
 ## Configure PHP
